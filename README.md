@@ -50,16 +50,4 @@ Softmax_activation| Non-Linear transformation to the outputs to compute Probabil
 
 
 
-# Model's Output
-
-![GitHub Logo](https://thkimorgblog.files.wordpress.com/2016/03/e18489e185b3e1848fe185b3e18485e185b5e186abe18489e185a3e186ba-2016-03-12-e1848be185a9e1848ce185a5e186ab-1-02-16.png?w=764)
-
-
-
-
-
-### Plot of Epochs(no of iterations over the Training dataset) vs Accuracy Of the Model 
-
-
-![GitHub Logo](http://imagine.enpc.fr/~zagoruys/cifar.png)
 
